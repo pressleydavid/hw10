@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment / secrets
+.env
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude local session state
+.claude/
+
+# Spark streaming artifacts
+check/
+output_csv/
+/tmp/
+
+# Watched folder is versioned empty (grader drops files in during execution)
+bike_csv_files/*.csv
