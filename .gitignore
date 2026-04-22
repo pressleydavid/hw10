@@ -28,3 +28,9 @@ output_csv/
 
 # Watched folder is versioned empty (grader drops files in during execution)
 bike_csv_files/*.csv
+
+.gitignore
+
+README.md
+
+

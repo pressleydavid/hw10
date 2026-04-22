@@ -1,6 +1,6 @@
 # ST554 HW10: Spark Structured Streaming
 
-This repo contains the solution notebook for HW10 of NC State's ST554 (Analysis of Big Data with Python).
+This repo contains the notebook for HW10 of NC State's ST554 (Analysis of Big Data with Python).
 
 ## Contents
 
